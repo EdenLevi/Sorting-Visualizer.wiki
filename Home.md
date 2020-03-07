@@ -16,11 +16,19 @@ A Sorting Algorithm Visualizer scripted in Python using Pygame.
 * Slow = Adds a delay of 20 milliseconds for every iteration of the sorting loop
 * Very slow = Adds a delay of 100 milliseconds for every iteration of the sorting loop
 
+## Sizes:
+* Huge = An array of 100 elements, each visualized as a line
+* Big = An array of 80 elements, each visualized as a line
+* Medium = An array of 40 elements, each visualized as a line
+* Small = An array of 20 elements, each visualized as a line
+* Very small = An array of 10 elements, each visualized as a line
+
 ## Legend:
 * Blue line = Still being processed.
 * Red line = Currently being inspected by the algorithm.
 * Purple line = In its final position in the sorted array.
 * Green line = Completed, will not be inspected again.
+* White line = Largest element in the inspected partition.
 
 # GIFs
 ## Bubble Sort
