@@ -9,6 +9,13 @@ A Sorting Algorithm Visualizer scripted in Python using Pygame.
 * Merge Sort
 * Heap Sort
 
+## Speeds:
+* Instant = Sorts the array using the sort() function with no regard to the algorithm
+* Fast = Sorts the array using the selected algorithm with no delay
+* Normal = Adds a delay of 5 milliseconds for every iteration of the sorting loop
+* Slow = Adds a delay of 20 milliseconds for every iteration of the sorting loop
+* Very slow = Adds a delay of 100 milliseconds for every iteration of the sorting loop
+
 ## Legend:
 * Blue line = Still being processed.
 * Red line = Currently being inspected by the algorithm.
